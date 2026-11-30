@@ -6,7 +6,7 @@
 
 ## Tentang Saya
 
-Lulusan S1 Sistem Informasi dengan pengalaman mengembangkan aplikasi web dan mobile melalui proyek dan Praktik Kerja Lapangan. Berpengalaman menggunakan PHP, Laravel, Next.js, MySQL, Flutter, Dart, React Native, HTML, CSS, JavaScript, serta integrasi REST API. Terbiasa mengembangkan fitur aplikasi, mengelola basis data, melakukan pengujian, serta menggunakan Git/GitHub dalam proses pengembangan. Memiliki kemampuan analisis, problem-solving, dan kemauan belajar untuk berkembang sebagai Software Developer.
+Lulusan S1 Sistem Informasi dengan pengalaman mengembangkan aplikasi web dan mobile melalui proyek dan Praktik Kerja Lapangan. Berpengalaman menggunakan PHP, Laravel, Next.js, Vue.js, MySQL, Flutter, Dart, React Native, HTML, CSS, JavaScript, serta integrasi REST API. Terbiasa mengembangkan fitur aplikasi, mengelola basis data, melakukan pengujian, serta menggunakan Git/GitHub dalam proses pengembangan. Memiliki kemampuan analisis, problem-solving, dan kemauan belajar untuk berkembang sebagai Software Developer.
 
 ## Pendidikan
 
@@ -34,7 +34,7 @@ Lulusan S1 Sistem Informasi dengan pengalaman mengembangkan aplikasi web dan mob
 ## Tech Stack
 
 - **Bahasa:** PHP, JavaScript, TypeScript, Dart, Python
-- **Web:** HTML, CSS, JavaScript, Laravel, CodeIgniter, Next.js, Tailwind CSS
+- **Web:** HTML, CSS, JavaScript, Laravel, CodeIgniter, Next.js, Vue.js, Tailwind CSS
 - **Mobile:** Flutter, React Native
 - **API:** REST API, API Integration
 - **Database:** MySQL, Relational Database Design, Prisma ORM
